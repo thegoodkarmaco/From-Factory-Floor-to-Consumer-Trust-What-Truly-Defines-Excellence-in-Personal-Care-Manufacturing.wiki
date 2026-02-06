@@ -11,7 +11,7 @@ Manufacturing quality directly influences how a product performs and how safe it
 
 ### Purpose-Driven Manufacturing with the Good Karma Co
 
-Purpose-driven manufacturing has become essential for brands that want to align values with performance. [the good karma co](https://www.thegoodkarmaco.com/) represents a model where ethical responsibility, quality focus, and mindful production practices are embedded into every stage of manufacturing. This approach allows brands to create personal care products that feel genuine and trustworthy while maintaining high standards of safety and effectiveness. Purpose-driven manufacturing strengthens brand narratives by ensuring that actions match messaging.
+Purpose-driven manufacturing has become essential for brands that want to align values with performance. [the good karma co](https://thegoodkarmawellness.com/) represents a model where ethical responsibility, quality focus, and mindful production practices are embedded into every stage of manufacturing. This approach allows brands to create personal care products that feel genuine and trustworthy while maintaining high standards of safety and effectiveness. Purpose-driven manufacturing strengthens brand narratives by ensuring that actions match messaging.
 
 ### The Expanding Role of Manufacturers Beyond Production
 
@@ -19,7 +19,7 @@ Manufacturers today contribute far more than physical production. They influence
 
 ### Identifying the Best Personal Care Manufacturers for Sustainable Growth
 
-Choosing the right manufacturing partner is a defining decision for any personal care brand. The [best personal care manufacturers](https://www.thegoodkarmaco.com/) combine technical expertise, quality assurance systems, and transparent operations. They act as collaborators rather than simple suppliers, supporting brands through product development, scaling, and market expansion. The right partnership can reduce operational risk while enabling consistent growth and adaptability.
+Choosing the right manufacturing partner is a defining decision for any personal care brand. The [best personal care manufacturers](https://thegoodkarmawellness.com/) combine technical expertise, quality assurance systems, and transparent operations. They act as collaborators rather than simple suppliers, supporting brands through product development, scaling, and market expansion. The right partnership can reduce operational risk while enabling consistent growth and adaptability.
 
 ### Scaling Production Without Sacrificing Consistency
 
